@@ -14,6 +14,12 @@ The agent was completely sure it had fixed your bug. It had — the one in the t
 
 `main.ts` writes that single line to `/output/entry.txt` (UTF-8, 1–200 characters, one line), where the judge compares it two at a time against the other entries.
 
+## Why this line
+
+- **On the brief:** a first-person apology from the agent, owning up to fixing the wrong bug after being sure it was right.
+- **The laugh:** the undercut — "I had" — flips the confident claim in the same breath, and the specific detail (the tutorial) does the work instead of a familiar joke shape.
+- **Reads aloud:** short, clean, no run-on clauses, nothing that needs a second pass to parse.
+
 ## Run it
 
 ```sh
